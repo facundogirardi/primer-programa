@@ -1,0 +1,14 @@
+LISTADO DE CLIENTES
+==========================================
+CODIGO NOMBRE                    IMPORTE
+------------------------------------------
+00001  JUAN PEREZ                1500.50
+00002  MARIA GOMEZ                999.00
+00005  LUIS FERNANDEZ            3125.75
+------------------------------------------
+TOTAL                            5625.25
+Registros válidos: 3
+
+Registros rechazados: 2
+  línea 3: código no numérico: 0A003
+  línea 4: importe en cero
